@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:29.801Z" hostname="vm" time="0.017">
+  <properties/>
+  <testcase name="namedOverrides_preRegisteredBeforeInitializeContext_surviveInitAndPaint()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.003"/>
+  <testcase name="overrideText_existingAndMissingValueId_overridesOnlyWhenSourceExists()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <testcase name="hostHooksAndStorage_actionsClickAreasPathsDataMapsShadersBitmaps_recordedFaithfully()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <testcase name="overrideFloat_fractionalValue_storesFloatWithoutTruncatingToInt()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="namedOverrides_sameNameMultiTypeAndMismatchedTypes_routesOnlyMatchingEntries()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="formatStateTrace_localeAndEdgeCases_canonicalizesNegativeZeroHexAndEscapes()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="getLong_longConstantIntegerAndMissingIds_returnsExpectedFallbacks()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="putObject_arbitraryValue_retrievableViaGetObject()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="zeroAndSameValueOverrides_booleanFalseZeroAndSelfText_stayLockedAndRestoreOnClear()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <testcase name="clearVariables_standaloneReset_wipesStateOverridesAndListenersPreservingPending()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="setNamedLong_longConstantApplyAndApplyDataOps_retainsOverriddenValue()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <testcase name="updateOps_idleContinuousAndTimeInSecListeners_returnsExpectedDelays()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="outOfBoundsIds_negativeAndLargeIds_avoidCrashesPhantomTracesAndNotifyListeners()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="namedOverrides_appliedAfterLoadVariableName_overrideAndClearCleanly()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <testcase name="listensTo_dirtyNotification_tracksAndNotifiesVariableSupport()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="negativeIds_intMapBackedWrites_ignoredWithoutThrowingOrAliasing()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <testcase name="clearVariables_reusedAcrossDocumentsAndStandalone_doesNotCorruptPriorDocumentState()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <testcase name="loadVariableName_reboundToNewId_removesStaleReverseMapping()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <testcase name="namedOverrides_appliedBeforeLoadVariableName_pendingAppliedAndClearedCleanly()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.0"/>
+  <testcase name="addCollection_arrayAccess_accessibleViaCollectionsAccess()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <testcase name="coreDocument_realInflationAndUpdateOps_producesDeterministicTraceWithNegativeControl()" classname="codes.ingram.rcli.conformance.tier1.ReferenceHeadlessRemoteContextTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

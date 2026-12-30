@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.641Z" hostname="vm" time="0.013">
+  <properties/>
+  <testcase name="layoutText_narrowWidthWithWideChars_neverExceedsColumnBudget()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.0"/>
+  <testcase name="layoutText_lineHeightMultiplierAndAdd_clampsToMinimumCellHeight()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.001"/>
+  <testcase name="layoutText_multiLineOverflow_truncatesAtMaxLines()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.001"/>
+  <testcase name="layoutText_oversizedWordAndWideChars_wrapsAtGraphemeBoundaries()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.001"/>
+  <testcase name="layoutText_singleLineEllipsisModes_fitsWithinMaxColumns()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.0"/>
+  <testcase name="terminalTextLayout_invalidVisibleLineCount_throwsIllegalArgument()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.001"/>
+  <testcase name="layoutText_allAlignmentsLtrAndRtl_computesExpectedXOffsets()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.001"/>
+  <testcase name="layoutText_hardNewlinesAndCrlf_splitsIntoSeparateLines()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.0"/>
+  <testcase name="layoutText_wordWrapAtWhitespace_breaksCleanlyWithoutTrailingSpace()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.0"/>
+  <testcase name="layoutText_degenerateDimensionsAndEmptyInputs_handlesSafely()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.001"/>
+  <testcase name="layoutText_slicedTextWithDecorations_preservesStyleAndBounds()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.001"/>
+  <testcase name="layoutText_singleLineClipAndVisible_truncatesOrOverflowsRespectively()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.0"/>
+  <testcase name="layoutText_rtlHebrewAndArabicWithCombiningMarks_reordersVisualRunsPreservingClusters()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.001"/>
+  <testcase name="layoutText_mixedBidiAndDefaultRtl_reordersVisualRunsCorrectly()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.001"/>
+  <testcase name="layoutText_coreTextEllipsisRetryLoop_terminatesWithClampedVisibleLines()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.002"/>
+  <testcase name="graphemeCluster_outOfRangeWidth_throwsIllegalArgument()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

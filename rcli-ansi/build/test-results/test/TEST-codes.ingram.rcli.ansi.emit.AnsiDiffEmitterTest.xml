@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.526Z" hostname="vm" time="0.007">
+  <properties/>
+  <testcase name="emitDiff_wideCharactersAndOverwrites_skipsContinuationAndPreservesAlignment()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.0"/>
+  <testcase name="emitFull_reverseAndStrikethroughAndResetShortcut_combinesParamsAndResetsConcisely()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.0"/>
+  <testcase name="emitDiff_adjacentAndNonAdjacentCells_emitsMinimalCupSequences()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.0"/>
+  <testcase name="emitFull_emptyGrid_returnsEmptyString()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.0"/>
+  <testcase name="emitDiff_nullOrResizedPrevious_fallsBackToFullEmit()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.001"/>
+  <testcase name="emitFull_underlineStyles_respectsExtendedUnderlinesFlag()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.001"/>
+  <testcase name="emitFull_boldAndDimTransitions_handlesSgr22Coupling()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.0"/>
+  <testcase name="emitFull_sameStyledConsecutiveCells_omitsRedundantSgrAndResetsOnceAtEnd()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.0"/>
+  <testcase name="emitDiff_identicalSnapshots_returnsEmptyString()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.0"/>
+  <testcase name="constructor_negativeOrigin_throwsIllegalArgument()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.001"/>
+  <testcase name="emitFull_maxIntOrigin_formatsCupWithoutOverflow()" classname="codes.ingram.rcli.ansi.emit.AnsiDiffEmitterTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

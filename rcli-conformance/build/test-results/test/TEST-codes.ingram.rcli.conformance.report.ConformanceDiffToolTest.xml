@@ -1,0 +1,1141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.report.ConformanceDiffToolTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:20.186Z" hostname="vm" time="1.319">
+  <properties/>
+  <testcase name="diff_removedProfileAndRemovedOpcodes_flagsOnlyTrueRegressions()" classname="codes.ingram.rcli.conformance.report.ConformanceDiffToolTest" time="0.011"/>
+  <testcase name="diff_removedAddedAndFailingTiers_surfacesFailedDeltaInMarkdown()" classname="codes.ingram.rcli.conformance.report.ConformanceDiffToolTest" time="0.001"/>
+  <testcase name="readReportOrNull_validUnknownKeysMissingOrDir_loadsOrReturnsNull(Path)" classname="codes.ingram.rcli.conformance.report.ConformanceDiffToolTest" time="0.258"/>
+  <testcase name="diff_sameAndImprovedReports_reportsNoRegressions()" classname="codes.ingram.rcli.conformance.report.ConformanceDiffToolTest" time="0.003"/>
+  <testcase name="diff_nullBaseline_returnsZeroDeltasAndBaselineLabels()" classname="codes.ingram.rcli.conformance.report.ConformanceDiffToolTest" time="0.001"/>
+  <testcase name="diff_waveZeroBaselineJsonToLiveWaveOneReport_deserializesCleanlyWithZeroRegressions(Path)" classname="codes.ingram.rcli.conformance.report.ConformanceDiffToolTest" time="1.041"/>
+  <testcase name="diff_supportedDowngradedToApproximated_flagsRegressionInMarkdown()" classname="codes.ingram.rcli.conformance.report.ConformanceDiffToolTest" time="0.001"/>
+  <system-out><![CDATA[Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> static Equality FAIL should not see this 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> static Equality FAIL should not see this 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  0.0
+Debug message :  color  0.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> static Equality FAIL should not see this 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> static Equality FAIL should not see this 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> static Equality FAIL should not see this 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> static Equality FAIL should not see this 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>> simple loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :   >>> count 1.0
+Debug message :   >>> count 2.0
+Debug message :   >>> count 3.0
+Debug message :   >>> count 4.0
+Debug message :   >>> count 5.0
+Debug message :   >>> count 6.0
+Debug message :   >>> count 7.0
+Debug message :   >>> count 8.0
+Debug message :   >>> count 9.0
+Debug message : >>> nested loop: 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> count2 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> count2 102.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> count2 202.0
+Debug message :  >>> static Equality check 0.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static Equality check 0.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static Equality check 0.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check 0.0
+Debug message :  >>> 10*10+10 = 110  110.0
+Debug message :   >>> count 0.0
+Debug message :         >>> count2 0.0
+Debug message :         >>> static Equality check k = i 0.0
+Debug message :         >>> count2 1.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 2.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 1.0
+Debug message :         >>> count2 100.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 101.0
+Debug message :         >>> static Equality check k = i 1.0
+Debug message :         >>> count2 102.0
+Debug message :         >>> static inequality check k != i 2.0
+Debug message :   >>> count 2.0
+Debug message :         >>> count2 200.0
+Debug message :         >>> static inequality check k != i 0.0
+Debug message :         >>> count2 201.0
+Debug message :         >>> static inequality check k != i 1.0
+Debug message :         >>> count2 202.0
+Debug message :         >>> static Equality check k = i 2.0
+Debug message : >>>>> i,15,MOD  0.0
+Debug message : >>>>> i,15,MOD  150.0
+Debug message : >>>>> i,15,MOD  300.0
+Debug message : >>>>> i,15,MOD  450.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+Debug message :  color  -1.0
+(ColorTheme.java:86). setTheme() (45) update  -3
+(ColorTheme.java:86). setTheme() (45) update  -2
+(ColorTheme.java:86). setTheme() (45) update  -3
+(ColorTheme.java:86). setTheme() (45) update  -3
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.494Z" hostname="vm" time="0.007">
+  <properties/>
+  <testcase name="compositeOnto_activeClipAndOffsets_respectsClipAndAvoidsOverflow()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.0"/>
+  <testcase name="compositeOnto_wideCharBothColumns_preservesBackgroundOnContinuation()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.0"/>
+  <testcase name="compositeOnto_sparseCanvas_preservesEmptyCellsAndBackground()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.001"/>
+  <testcase name="cellChar_outOfBoundsCell_throwsIndexOutOfBounds()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.0"/>
+  <testcase name="constructor_validAndZeroDimensions_computesPixelResolution()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.0"/>
+  <testcase name="compositeOnto_overwritingWideCharContinuation_cleansUpWideLeader()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.001"/>
+  <testcase name="constructor_negativeOrOverflowDimensions_throwsIllegalArgument()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.001"/>
+  <testcase name="clearDot_lastDotCleared_resetsMaskAndCellColor()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.0"/>
+  <testcase name="setDot_outOfBoundsCoordinates_ignoredSilently()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.0"/>
+  <testcase name="setDot_allEightSubCellPositions_matchesIsoBrailleBitMapping()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

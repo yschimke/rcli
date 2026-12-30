@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:30.205Z" hostname="vm" time="0.01">
+  <properties/>
+  <testcase name="getTextBounds_nonEmptyText_returnsNonZeroBaselineRelativeBounds()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.001"/>
+  <testcase name="clipAndTransform_rotateNegativeScaleSkewAndOverflow_handlesAllTransformsSafely()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.0"/>
+  <testcase name="layoutComplexText_invalidLimitsExtremeSpacingAndEmptyLines_clampsAndSaturates()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.001"/>
+  <testcase name="getTextBounds_endSentinelAndEdgeSlices_clampsSafelyAndRespectsFontHeightFlag()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.0"/>
+  <testcase name="clipAndTransform_saveRestoreAndNesting_isolatesClipsAndHandlesUnderflow()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.0"/>
+  <testcase name="coreTextLayout_skikoReferenceVsZeroBoundsTrap_measuresNonZeroComponentBounds()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.002"/>
+  <testcase name="textMeasurement_unpairedSurrogatesAndSplitEmoji_sanitizesWithoutNativeCrash()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.001"/>
+  <testcase name="layoutComplexText_wrappingNewlinesAndSpacing_computesDeterministicLines()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.001"/>
+  <testcase name="applyAndReplacePaint_textSizeStackChanges_updatesMeasuredBoundsAndRestores()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.0"/>
+  <testcase name="layoutComplexText_maxLinesClampAndTightEllipsis_terminatesCleanly()" classname="codes.ingram.rcli.conformance.tier2.SkikoReferencePaintContextTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

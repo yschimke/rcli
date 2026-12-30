@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.tier3.KittyTier3ConformanceTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:30.221Z" hostname="vm" time="0.176">
+  <properties/>
+  <testcase name="renderToBufferedImage_negativeVsNonNegativeZIndex_compositesBehindAndAboveText()" classname="codes.ingram.rcli.conformance.tier3.KittyTier3ConformanceTest" time="0.005"/>
+  <testcase name="feed_osc66TextSizingSpans_recordsScaleAndRendersLargerGlyphsThanNormalText()" classname="codes.ingram.rcli.conformance.tier3.KittyTier3ConformanceTest" time="0.002"/>
+  <testcase name="feed_malformedApcGAndOsc66_recordsErrorsWithoutCrashing()" classname="codes.ingram.rcli.conformance.tier3.KittyTier3ConformanceTest" time="0.001"/>
+  <testcase name="runKittyTier3_representativeCorpus_passesWithZeroMalformedAndHighSsim()" classname="codes.ingram.rcli.conformance.tier3.KittyTier3ConformanceTest" time="0.158"/>
+  <testcase name="compare_identicalVsInvertedImages_returnsOneForIdenticalAndFailsThresholdForInverted()" classname="codes.ingram.rcli.conformance.tier3.KittyTier3ConformanceTest" time="0.004"/>
+  <testcase name="compareAndRunKittyTier3_invalidArguments_throwsIllegalArgument()" classname="codes.ingram.rcli.conformance.tier3.KittyTier3ConformanceTest" time="0.001"/>
+  <testcase name="feed_chunkedZlibApcG_decodesAndCompositesExpectedRgbaPixels()" classname="codes.ingram.rcli.conformance.tier3.KittyTier3ConformanceTest" time="0.001"/>
+  <testcase name="feed_apcGDeleteCommands_removesPlacementsAndFreesStoredImages()" classname="codes.ingram.rcli.conformance.tier3.KittyTier3ConformanceTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

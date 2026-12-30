@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.593Z" hostname="vm" time="0.019">
+  <properties/>
+  <testcase name="tweenPath_rewoundPaddingAndNegativeConicWeight_acceptsPaddingAndRejectsNegativeWeight()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.002"/>
+  <testcase name="drawSector_rotatedAndSmallScale_preservesMultiColumnGeometry()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.002"/>
+  <testcase name="drawPath_malformedAndAdversarialStreams_safelyNoOps()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.004"/>
+  <testcase name="drawTextOnPath_validAndInvalidInputs_anchorsTextWithOffsetsAndClip()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.001"/>
+  <testcase name="combinePath_xorAndUnmovedSecondPath_insertsMovePrefixWithoutStitching()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.001"/>
+  <testcase name="combinePath_unionIntersectDifferenceAndInvalid_producesExpectedPaths()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.001"/>
+  <testcase name="drawTextOnCircle_alignmentPlacementAndGuards_anchorsTextCorrectly()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.001"/>
+  <testcase name="drawPath_subPathTrimRange_drawsOnlyRequestedArcSlice()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.0"/>
+  <testcase name="drawTextOnCircle_warpRadiusOffsetAndNegativeClamp_shiftsAnchorAccurately()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.0"/>
+  <testcase name="drawArc_filledChordAndLargeStartAngle_preservesGeometryAndNormalization()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.003"/>
+  <testcase name="drawPath_moveLineQuadConicCubicClose_decodesAllUpstreamVerbs()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.001"/>
+  <testcase name="tweenPath_compatibleAndIncompatiblePaths_interpolatesOrRejectsCleanly()" classname="codes.ingram.rcli.ansi.paint.StandardPathAndCurvedTextTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

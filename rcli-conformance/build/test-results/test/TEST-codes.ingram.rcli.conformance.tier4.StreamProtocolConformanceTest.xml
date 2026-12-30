@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.tier4.StreamProtocolConformanceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:30.814Z" hostname="vm" time="0.014">
+  <properties/>
+  <testcase name="serve_invalidMessagesAndOutOfBoundsMouse_emitsRecoverableErrorsWithoutMutatingSession()" classname="codes.ingram.rcli.conformance.tier4.StreamProtocolConformanceTest" time="0.007"/>
+  <testcase name="serve_fullNdjsonRoundTrip_emitsReadyReportFocusHostActionAndFrames()" classname="codes.ingram.rcli.conformance.tier4.StreamProtocolConformanceTest" time="0.007"/>
+  <system-out><![CDATA[(ColorTheme.java:86). setTheme() (45) update  -2
+(ColorTheme.java:86). setTheme() (45) update  -3
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

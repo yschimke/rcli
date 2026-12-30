@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:30.193Z" hostname="vm" time="0.012">
+  <properties/>
+  <testcase name="parse_canonicalDumpAndRoundTrip_reconstructsExactTreeWithNegativeIdsAndNonFiniteBounds()" classname="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" time="0.002"/>
+  <testcase name="dump_visibilityFixtures_mapsVisibleInvisibleAndGoneStates()" classname="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" time="0.001"/>
+  <testcase name="diff_extremeBoundsZeroToleranceAndNestedGrandchild_handlesPrecisionAndPaths()" classname="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" time="0.001"/>
+  <testcase name="format_frenchLocaleAndNegativeZero_usesDotDecimalAndNormalizedZero()" classname="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" time="0.0"/>
+  <testcase name="diff_structuralAndMetadataDivergence_reportsAllDiffKindsWithPaths()" classname="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" time="0.001"/>
+  <testcase name="diff_boundsToleranceAndNonFiniteValues_reportsExactPassAndFailureCases()" classname="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" time="0.0"/>
+  <testcase name="parse_malformedSyntaxOrInvalidIndentation_throwsIllegalArgument()" classname="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" time="0.001"/>
+  <testcase name="dump_modifierOrderingFixtures_producesDistinctCanonicalDumps()" classname="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" time="0.001"/>
+  <testcase name="extractAndDump_documentWithoutLayoutRoot_returnsNullEmptyAndRootDiffs()" classname="codes.ingram.rcli.conformance.tier2.LayoutTreeDumperTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.corpus.UpstreamCorpusFetcherTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:20.157Z" hostname="vm" time="0.027">
+  <properties/>
+  <testcase name="loadOptionalUpstreamCorpus_gradleSystemProperties_wiresFullCorpusOptIn()" classname="codes.ingram.rcli.conformance.corpus.UpstreamCorpusFetcherTest" time="0.004"/>
+  <testcase name="fetch_withExpectedManifestAndCache_downloadsVerifiesAndReusesValidCache()" classname="codes.ingram.rcli.conformance.corpus.UpstreamCorpusFetcherTest" time="0.007"/>
+  <testcase name="loadOptionalUpstreamCorpus_disabledVsEnabled_skipsOfflineAndVerifiesWhenEnabled()" classname="codes.ingram.rcli.conformance.corpus.UpstreamCorpusFetcherTest" time="0.002"/>
+  <testcase name="verifyDirectory_corruptManifestTamperedOrMissingFile_throwsExpectedErrors()" classname="codes.ingram.rcli.conformance.corpus.UpstreamCorpusFetcherTest" time="0.007"/>
+  <testcase name="source_invalidCommitRepoOrFileName_throwsIllegalArgument()" classname="codes.ingram.rcli.conformance.corpus.UpstreamCorpusFetcherTest" time="0.002"/>
+  <testcase name="fetch_discoveredListingMode_writesSortedManifestAndReusesSameCommitCache()" classname="codes.ingram.rcli.conformance.corpus.UpstreamCorpusFetcherTest" time="0.003"/>
+  <testcase name="fetch_sha256Mismatch_throwsIllegalStateWithoutWritingCorruptFile()" classname="codes.ingram.rcli.conformance.corpus.UpstreamCorpusFetcherTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

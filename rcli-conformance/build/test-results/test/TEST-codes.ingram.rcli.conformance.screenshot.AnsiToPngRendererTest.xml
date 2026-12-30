@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:29.749Z" hostname="vm" time="0.029">
+  <properties/>
+  <testcase name="renderToPng_emptyGridOrInvalidDimensions_throwsIllegalArgument()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.0"/>
+  <testcase name="renderToPng_brailleDotPatterns_rendersExactSubCellPositionsAndBlankWithoutTofu()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.002"/>
+  <testcase name="renderToPng_unpairedUtf16Surrogates_matchesReplacementGlyphWithoutCrash()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.004"/>
+  <testcase name="renderToPng_extremeTextScaleWithDottedUnderline_completesAndClipsCleanly()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.009"/>
+  <testcase name="renderToPng_boxDrawingBlocksAndDimmedCross_rendersSeamlessUniformPixels()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.001"/>
+  <testcase name="renderToPng_themesBoldDimItalicAndTextScale_appliesAttributesAndRestores()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.003"/>
+  <testcase name="tryDraw_brailleAndDegenerateBox_preservesPaintStateAndHandlesZeroSize()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.0"/>
+  <testcase name="renderToPng_zOrderedAndTranslucentLayers_rendersDeterministicComposite()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.0"/>
+  <testcase name="renderToPng_reversedWideCharacter_paintsBackgroundAcrossBothColumns()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.0"/>
+  <testcase name="renderToPng_oversizedLayerBounds_clipsCleanlyWithoutOverflow()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.0"/>
+  <testcase name="renderToPng_midSurrogateDrawTextRunDocument_rendersValidPngWithoutCrash()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.002"/>
+  <testcase name="sanitizeUtf16_unpairedSurrogatesAndValidPairs_replacesOnlyUnpairedOnSlowPath()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.0"/>
+  <testcase name="renderToPng_allUnderlineStylesAndSmallCells_rendersDistinctDecorations()" classname="codes.ingram.rcli.conformance.screenshot.AnsiToPngRendererTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

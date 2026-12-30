@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.canvas.BoxDrawingPainterTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.459Z" hostname="vm" time="0.012">
+  <properties/>
+  <testcase name="drawBorder_allFourStyles_paintsExactCornersEdgesAndLeavesInteriorUntouched()" classname="codes.ingram.rcli.ansi.canvas.BoxDrawingPainterTest" time="0.001"/>
+  <testcase name="fillRect_invalidFillGrapheme_throwsIllegalArgument()" classname="codes.ingram.rcli.ansi.canvas.BoxDrawingPainterTest" time="0.007"/>
+  <testcase name="drawFilledBox_standardRect_fillsInteriorAndDrawsBorderWithFillBg()" classname="codes.ingram.rcli.ansi.canvas.BoxDrawingPainterTest" time="0.001"/>
+  <testcase name="drawBorder_nullVsExplicitBackground_preservesOrOverridesCellBg()" classname="codes.ingram.rcli.ansi.canvas.BoxDrawingPainterTest" time="0.0"/>
+  <testcase name="drawBorder_degenerateRectSizes_rendersExpectedFallbackGlyphs()" classname="codes.ingram.rcli.ansi.canvas.BoxDrawingPainterTest" time="0.0"/>
+  <testcase name="fillRect_customGraphemeAndAttrs_fillsOnlyInsideRect()" classname="codes.ingram.rcli.ansi.canvas.BoxDrawingPainterTest" time="0.001"/>
+  <testcase name="drawBorder_wideCharsWithNullBackground_preservesAllColumnsBackgrounds()" classname="codes.ingram.rcli.ansi.canvas.BoxDrawingPainterTest" time="0.0"/>
+  <testcase name="drawBorder_offScreenHugeAndClippedRects_executesFastAndRespectsClip()" classname="codes.ingram.rcli.ansi.canvas.BoxDrawingPainterTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

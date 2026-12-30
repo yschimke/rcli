@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:24.795Z" hostname="vm" time="3.791">
+  <properties/>
+  <testcase name="generate_corruptFixtureBytes_recordsErrorWithoutAbortingRemainingFixtures(Path)" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="0.049"/>
+  <testcase name="uniqueSafeFileStem_unsafeAndCollidingIds_sanitizesAndDeduplicates()" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="0.001"/>
+  <testcase name="generate_existingStaleImagesInOutputDir_removesOrphanedPngs(Path)" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="0.02"/>
+  <testcase name="main_galleryCommand_supportsUpstreamDirectoryAndRejectsMissing(Path)" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="1.919"/>
+  <testcase name="generate_withCmpReferenceRenderer_writesReferencePngAndReferenceDiff(Path)" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="1.723"/>
+  <testcase name="passed_lowSsimOrMalformedSequences_returnsFalse()" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="0.001"/>
+  <testcase name="generate_curatedFixtures_writesIndexHtmlAndSideBySidePngsWithHighSsim(Path)" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="0.055"/>
+  <testcase name="generate_referenceRendererFailure_preservesRcliPassAndSurfacesReferenceError(Path)" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="0.017"/>
+  <testcase name="generate_invalidArguments_throwsIllegalArgument(Path)" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="0.002"/>
+  <testcase name="renderHtml_xssInMetadata_escapesAllDynamicFields(Path)" classname="codes.ingram.rcli.conformance.report.CorpusGalleryGeneratorTest" time="0.001"/>
+  <system-out><![CDATA[Corpus visual gallery (upstream) generated at /tmp/junit-15951480973409682687/gallery-out/index.html: 1/1 passed (failed=0).
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

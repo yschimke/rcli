@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.paint.StandardVectorDrawerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.613Z" hostname="vm" time="0.014">
+  <properties/>
+  <testcase name="drawSector_strokeAndFill_drawsPieWedgeMeetingCenter()" classname="codes.ingram.rcli.ansi.paint.StandardVectorDrawerTest" time="0.001"/>
+  <testcase name="drawOval_axisAlignedAndRotated_transformsGeometryCorrectly()" classname="codes.ingram.rcli.ansi.paint.StandardVectorDrawerTest" time="0.001"/>
+  <testcase name="drawCircle_strokeFillAndNegativeControls_rendersExpectedBraille()" classname="codes.ingram.rcli.ansi.paint.StandardVectorDrawerTest" time="0.001"/>
+  <testcase name="drawLine_exactBinaryHugeAndSuperScaledCoords_spansFullViewport()" classname="codes.ingram.rcli.ansi.paint.StandardVectorDrawerTest" time="0.003"/>
+  <testcase name="drawArc_quadrantSweepAndNegativeControls_rendersExpectedQuadrant()" classname="codes.ingram.rcli.ansi.paint.StandardVectorDrawerTest" time="0.001"/>
+  <testcase name="drawOvalArcSector_anisotropicShearedMatrix_matchesScaledReference()" classname="codes.ingram.rcli.ansi.paint.StandardVectorDrawerTest" time="0.002"/>
+  <testcase name="drawLine_diagonalClippedAndNegativeControls_rendersBrailleWithinClipOnly()" classname="codes.ingram.rcli.ansi.paint.StandardVectorDrawerTest" time="0.002"/>
+  <testcase name="drawLine_hugeCancellingAffineTerms_rendersExactWorldDiagonal()" classname="codes.ingram.rcli.ansi.paint.StandardVectorDrawerTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.schema.SchemaAuditTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:29.712Z" hostname="vm" time="0.036">
+  <properties/>
+  <testcase name="audit_schemaOpcodeAbsentFromRuntime_failsWithMissingFromRuntime()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.004"/>
+  <testcase name="audit_kittyProfileAgainstLiveSchemaAndRuntime_passesAllSchemaAndRuntimeOpcodes()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.005"/>
+  <testcase name="audit_duplicateSchemaOpcodeIds_throwsIllegalArgument()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.003"/>
+  <testcase name="audit_standardProfileAllConfigurationVariants_passesConsistently()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.003"/>
+  <testcase name="audit_staleUnknownClassifiedOpcode_failsWithStaleIds()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.002"/>
+  <testcase name="audit_missingSchemaAndExperimentalRuntimeOpcodes_failsWithMissingIds()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.002"/>
+  <testcase name="audit_kittyProfileAllConfigurationVariants_passesConsistently()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.003"/>
+  <testcase name="audit_standardProfileAgainstLiveSchemaAndRuntime_passesAllSchemaAndRuntimeOpcodes()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.002"/>
+  <testcase name="audit_emptySchemaOrEmptyRuntimeOpcodes_throwsIllegalArgument()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.004"/>
+  <testcase name="audit_apiLevelMismatchAndSupportDisagreement_failsAudit()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.004"/>
+  <testcase name="audit_rogueProfileReturningNonUnsupportedForUnregisteredOpcodes_failsAudit()" classname="codes.ingram.rcli.conformance.schema.SchemaAuditTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

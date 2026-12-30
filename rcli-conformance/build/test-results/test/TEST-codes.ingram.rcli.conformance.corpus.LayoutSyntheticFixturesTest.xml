@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:19.930Z" hostname="vm" time="0.115">
+  <properties/>
+  <testcase name="collapsibleRowFixtures_constrainedVsSpacious_collapsesLowerPriorityChild()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.019"/>
+  <testcase name="modifierOrderingFixtures_widthThenPaddingVsPaddingThenWidth_divergesMeasuredBounds()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.004"/>
+  <testcase name="scrollFixtures_verticalScrollVsUnscrolled_divergesScrollModifierAndDimensions()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.003"/>
+  <testcase name="stateLayoutFixtures_stateZeroVsStateOne_switchesActiveBranch()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.003"/>
+  <testcase name="weightFixtures_asymmetricVsEqual_distributesHorizontalWidthsProportionally()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.003"/>
+  <testcase name="buildBytes_repeatedCallsAndMutation_returnsDeterministicIndependentCopy()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.004"/>
+  <testcase name="rowFixtures_spacedCenteredVsTightStart_divergesChildPlacement()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.002"/>
+  <testcase name="collapsibleColumnFixtures_constrainedVsSpacious_collapsesLowerPriorityChild()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.002"/>
+  <testcase name="boxFixtures_centeredVsTopStart_divergesChildCoordinates()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.002"/>
+  <testcase name="all_inflateMeasureAndPaint_succeedsWithRootLayoutComponent()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.047"/>
+  <testcase name="flowFixtures_narrowVsWide_wrapsThirdChildOntoSecondRow()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.002"/>
+  <testcase name="visibilityFixtures_goneInvisibleAndVisible_divergesVisibilityAndSiblingPosition()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.003"/>
+  <testcase name="syntheticFixture_invalidArguments_throwsIllegalArgument()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.002"/>
+  <testcase name="rtlFixtures_rtlVsLtr_reversesHorizontalChildOrder()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.002"/>
+  <testcase name="clipFixtures_clippedVsUnclipped_divergesClipModifierAndPaintCalls()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.002"/>
+  <testcase name="all_catalogInvariants_enforcesUniqueIdsAndSymmetricPairs()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.002"/>
+  <testcase name="columnFixtures_spacedCenteredVsTightTop_divergesChildPlacement()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.005"/>
+  <testcase name="fitBoxFixtures_constrainedVsSpacious_selectsDistinctBranch()" classname="codes.ingram.rcli.conformance.corpus.LayoutSyntheticFixturesTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

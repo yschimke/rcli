@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.app.InspectCommandTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:06.438Z" hostname="vm" time="0.16">
+  <properties/>
+  <testcase name="inspect_invalidRcBytes_exitsWithStatusOneAndError()" classname="codes.ingram.rcli.app.InspectCommandTest" time="0.007"/>
+  <testcase name="inspect_opsVarsLayoutFlags_printsHistogramVariablesAndMeasuredLayoutTree()" classname="codes.ingram.rcli.app.InspectCommandTest" time="0.077"/>
+  <testcase name="inspect_missingFile_exitsNonZeroWithError()" classname="codes.ingram.rcli.app.InspectCommandTest" time="0.019"/>
+  <testcase name="inspect_jsonFlag_emitsValidJsonAndRespectsOptionalSections()" classname="codes.ingram.rcli.app.InspectCommandTest" time="0.021"/>
+  <testcase name="inspect_invalidProfileFlag_exitsNonZero()" classname="codes.ingram.rcli.app.InspectCommandTest" time="0.004"/>
+  <testcase name="rootCommand_helpFlag_listsInspectAndRenderSubcommands()" classname="codes.ingram.rcli.app.InspectCommandTest" time="0.007"/>
+  <testcase name="inspect_defaultFlags_printsMetadataAndOmitsOptionalSections()" classname="codes.ingram.rcli.app.InspectCommandTest" time="0.005"/>
+  <testcase name="inspect_kittyProfile_upgradesVectorOpcodeToSupported()" classname="codes.ingram.rcli.app.InspectCommandTest" time="0.014"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

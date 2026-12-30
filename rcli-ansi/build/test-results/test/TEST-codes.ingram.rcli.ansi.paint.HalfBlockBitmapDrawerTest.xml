@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.paint.HalfBlockBitmapDrawerTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.541Z" hostname="vm" time="0.01">
+  <properties/>
+  <testcase name="drawBitmap_sourceSubRectAndScaling_samplesClampedRegionOnly()" classname="codes.ingram.rcli.ansi.paint.HalfBlockBitmapDrawerTest" time="0.001"/>
+  <testcase name="drawBitmap_largeOffsetIntAndOverflowingTransformBounds_rendersVisibleViewport()" classname="codes.ingram.rcli.ansi.paint.HalfBlockBitmapDrawerTest" time="0.001"/>
+  <testcase name="drawBitmap_wideCharAndExistingHalfBlock_preservesContinuationAndCompositesHalves()" classname="codes.ingram.rcli.ansi.paint.HalfBlockBitmapDrawerTest" time="0.001"/>
+  <testcase name="drawBitmap_transformsClipNonIntegerMetricsAndNegativeControls_behavesAccurately()" classname="codes.ingram.rcli.ansi.paint.HalfBlockBitmapDrawerTest" time="0.001"/>
+  <testcase name="standardPaintContext_wireBufferVectorAndBitmapDocument_rendersEndToEnd()" classname="codes.ingram.rcli.ansi.paint.HalfBlockBitmapDrawerTest" time="0.004"/>
+  <testcase name="drawBitmap_fullRectTwoRowPixels_encodesUpperHalfBlockAndSolidSpace()" classname="codes.ingram.rcli.ansi.paint.HalfBlockBitmapDrawerTest" time="0.0"/>
+  <testcase name="drawBitmap_alphaTransparencyAndBlending_preservesAndBlendsBackground()" classname="codes.ingram.rcli.ansi.paint.HalfBlockBitmapDrawerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

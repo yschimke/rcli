@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.472Z" hostname="vm" time="0.021">
+  <properties/>
+  <testcase name="drawLine_hugeClippedAndNonFiniteCoordinates_clipsCleanlyOrIgnores()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.003"/>
+  <testcase name="drawSector_outlinedAndFilledAndFullCircle_excludesOutsideQuadrants()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.002"/>
+  <testcase name="fillPolygon_triangleAndConcaveUShape_fillsInteriorAndPreservesNotch()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.001"/>
+  <testcase name="drawCircle_outlineVsFilledAndDegenerateRadii_matchesExpectedFill()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.001"/>
+  <testcase name="drawLine_extremeDiagonalCoordinates_preservesSymmetryAndAccuracy()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.004"/>
+  <testcase name="drawLine_cardinalAndDiagonal_setsExpectedDotsAndLeavesOffLineEmpty()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.0"/>
+  <testcase name="drawPolyline_openVsClosedAndSinglePoint_connectsExpectedSegments()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.002"/>
+  <testcase name="drawArc_quadrantAndNegativeAndZeroSweep_followsRemoteComposeAngles()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.0"/>
+  <testcase name="drawArc_wrapAroundAndLargeStartAngles_matchesNormalizedQuadrant()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.0"/>
+  <testcase name="fillPolygon_extremeDiagonalTriangle_clipsHalfPlaneAccurately()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.004"/>
+  <testcase name="drawOval_thinOnePixelFilled_coversFullSpanLikeOutline()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.001"/>
+  <testcase name="drawOval_reversedBounds_normalizesAndRastersProperly()" classname="codes.ingram.rcli.ansi.canvas.BrailleCanvasShapeTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

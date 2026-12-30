@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.628Z" hostname="vm" time="0.012">
+  <properties/>
+  <testcase name="layoutText_oneColumnWideCharsMultiLine_emitsCoalescedEllipsisPerLine()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" time="0.002"/>
+  <testcase name="layoutText_fittingTrailingSpacesAndZeroCols_isConsistentAcrossMaxLines()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" time="0.001"/>
+  <testcase name="layoutText_rtlPairedDelimiters_mirrorsInOddRunsOnly()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" time="0.002"/>
+  <testcase name="layoutText_extremeFiniteMetricsAndConstraints_saturatesWithoutOverflow()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" time="0.002"/>
+  <testcase name="layoutText_unknownOverflowAtOneColumn_clipsWithoutEllipsis()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" time="0.001"/>
+  <testcase name="layoutText_whitespaceOnlyOverflowMultiLine_appliesEllipsisConsistently()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" time="0.001"/>
+  <testcase name="layoutText_nonIntegerCellMetrics_avoidsFloat32FloorOffByOne()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" time="0.001"/>
+  <testcase name="layoutText_middleEllipsisWithDroppedLines_appendsTrailingEllipsis()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" time="0.001"/>
+  <testcase name="resolveLimits_atFloatExactIntBoundary_neverOvercountsBudget()" classname="codes.ingram.rcli.ansi.text.TerminalTextLayoutEdgeCaseTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

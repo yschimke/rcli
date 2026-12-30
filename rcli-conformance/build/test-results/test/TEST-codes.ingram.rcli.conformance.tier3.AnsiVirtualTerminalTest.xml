@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:30.216Z" hostname="vm" time="0.005">
+  <properties/>
+  <testcase name="feed_sgrColorsAndAttributes_tracksTruecolorAnsi256Ansi16AndStyles()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.0"/>
+  <testcase name="feed_altScreenAndCursorVisibilityAndSyncOutput_tracksModesAndRestoresMainBuffer()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.001"/>
+  <testcase name="feed_sgrColonUnderlineAndColorSubparams_updatesAttrsAndColors()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.0"/>
+  <testcase name="feed_cupAndRelativeCursorMoves_positionsTextAndClampsOutOfBounds()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.001"/>
+  <testcase name="constructorAndAccessors_invalidDimensionsOrOutOfBoundsRow_throwsExpectedExceptions()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.001"/>
+  <testcase name="feed_wideCjkAndEmojiGraphemes_writesLeaderAndContinuationCells()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.0"/>
+  <testcase name="feed_malformedEscapeSequences_recordsAllErrorsWithoutCrashing()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.001"/>
+  <testcase name="feed_plainAsciiAndNewlines_populatesCellsAndRowText()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.0"/>
+  <testcase name="feed_eraseDisplayAndEraseLineModes_clearsExpectedRangesWithActiveBg()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.0"/>
+  <testcase name="feed_oscValidTerminatorsBelAndSt_acceptsWithoutMalformedSequences()" classname="codes.ingram.rcli.conformance.tier3.AnsiVirtualTerminalTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

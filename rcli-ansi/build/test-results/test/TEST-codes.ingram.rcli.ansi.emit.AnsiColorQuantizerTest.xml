@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="codes.ingram.rcli.ansi.emit.AnsiColorQuantizerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-29T19:46:17.502Z" hostname="vm" time="0.007">
+  <properties/>
+  <testcase name="quantizedColor_outOfRangeComponents_throwsIllegalArgument()" classname="codes.ingram.rcli.ansi.emit.AnsiColorQuantizerTest" time="0.003"/>
+  <testcase name="quantize_ansi16ExactPaletteAndMidtones_picksNearestPaletteIndex()" classname="codes.ingram.rcli.ansi.emit.AnsiColorQuantizerTest" time="0.001"/>
+  <testcase name="quantize_ansiLevelNone_mapsRgbToDefault()" classname="codes.ingram.rcli.ansi.emit.AnsiColorQuantizerTest" time="0.0"/>
+  <testcase name="quantize_defaultColorAllLevels_returnsDefault()" classname="codes.ingram.rcli.ansi.emit.AnsiColorQuantizerTest" time="0.001"/>
+  <testcase name="quantize_trueColorLevel_preservesExactRgbChannels()" classname="codes.ingram.rcli.ansi.emit.AnsiColorQuantizerTest" time="0.0"/>
+  <testcase name="sgrParams_allQuantizedVariants_formatsFgAndBgCorrectly()" classname="codes.ingram.rcli.ansi.emit.AnsiColorQuantizerTest" time="0.001"/>
+  <testcase name="quantize_ansi256GrayVsCubeCompetition_picksCloserAndBreaksTiesToCube()" classname="codes.ingram.rcli.ansi.emit.AnsiColorQuantizerTest" time="0.0"/>
+  <testcase name="quantize_ansi256Boundaries_matchesExactCubeAndGrayscaleIndices()" classname="codes.ingram.rcli.ansi.emit.AnsiColorQuantizerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
