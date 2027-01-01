@@ -1,10 +1,19 @@
 -- Shows RemoteCompose documents as blocks in Rex (https://www.superlogical.com/rex).
 --
 -- Each block runs one `rcli stream`, sends it sizes, keys and the mouse as JSON lines, and draws the
--- frames that come back. See README.md. Rex runs this with Lua 5.1, and its API for blocks
+-- frames that come back. With RexKit and rcrender it can show pictures instead: rcrender takes the same
+-- messages, and keeps replacing an image file. See README.md. Rex runs this with Lua 5.1, and its API for blocks
 -- (`rex.block_type`) is experimental.
 
 local RCLI = (rex.settings or {}).rcli or "rcli"
+
+-- What pictures need: rcrender, and RexKit, which has the directory only if Rex can show them.
+local RCRENDER = (rex.settings or {}).rcrender
+local has_kit, kit = pcall(require, "rexkit")
+local PICTURES = RCRENDER and has_kit and os.getenv("REXKIT_IMAGES")
+
+-- The width of a cell in a document's pixels, as in rcli.
+local CELL_WIDTH = 10
 
 -- The most frames a second for a document that animates.
 local FRAMES_PER_SECOND = 20
@@ -136,7 +145,15 @@ local function send(self, message)
 end
 
 local function send_size(self, width, height)
-  send(self, { type = "resize", columns = width, rows = height })
+  -- A picture has the shape of the cells. RexKit knows it, some time after it first draws.
+  local cell = self.cache.picture and self.cache.rexkit_cell
+  send(self, {
+    type = "resize",
+    columns = width,
+    rows = height,
+    cellPixelWidth = cell and CELL_WIDTH or nil,
+    cellPixelHeight = cell and CELL_WIDTH * cell.tall / cell.wide or nil,
+  })
 end
 
 -- The document as rcli's binary frame: a 2, the length in four bytes, and the bytes.
@@ -152,7 +169,7 @@ local function send_document(self)
   if not cache.process or not cache.width or not cache.document then return end
   send_size(self, cache.width, cache.height)
   for _, message in ipairs(cache.queue) do send(self, message) end
-  cache.process:write(binary_frame(cache.document))
+  if not cache.picture then cache.process:write(binary_frame(cache.document)) end
   cache.document, cache.queue = nil, nil
 end
 
@@ -188,6 +205,10 @@ local function receive(self, output)
     local read, message = pcall(rex.json.decode, line)
     if not read or type(message) ~= "table" then
       rex.log("warn", "rcli said something that isn't JSON: " .. line)
+    elseif message.type == "frame" and cache.picture then
+      -- rcrender answers the next request only when something has changed.
+      cache.wake = 0
+      self:redraw()
     elseif message.type == "frame" then
       -- A frame for an earlier size is followed by one for this size.
       if message.columns == cache.width and message.rows == cache.height then
@@ -226,14 +247,17 @@ local waiting, processes, supervising = {}, {}, false
 
 local function start_process(self)
   if self.cache.closed then return end
-  local process, problem = rex.exec.start({ RCLI, "stream", "--profile", "standard" }, {
+  local picture = self.cache.picture
+  local command = picture and { RCRENDER, "-i", picture, self.options.path }
+    or { RCLI, "stream", "--profile", "standard" }
+  local process, problem = rex.exec.start(command, {
     env = { PATH = rex.exec.login_path() },
     stdin = true,
     -- Rex shows a redraw only if it is asked for in one of the block's own callbacks.
     stdout = function(output) in_block(self, function() receive(self, output) end) end,
   })
   if not process then
-    in_block(self, function() fail(self, "Can't run rcli: " .. tostring(problem)) end)
+    in_block(self, function() fail(self, "Can't run " .. command[1] .. ": " .. tostring(problem)) end)
   elseif self.cache.closed then
     process:kill()
   else
@@ -255,7 +279,7 @@ local function supervise()
       if not process:running() then
         processes[process] = nil
         self.cache.process = nil
-        in_block(self, function() fail(self, "rcli stopped") end)
+        in_block(self, function() fail(self, (self.cache.picture and "rcrender" or "rcli") .. " stopped") end)
       end
     end
   until not next(processes) and #waiting == 0
@@ -267,6 +291,7 @@ local function start(self)
   local cache = self.cache
   if cache.screen then return end
   cache.output, cache.queue, cache.screen = "", {}, new_screen()
+  cache.picture = PICTURES and not self.options.text and PICTURES .. "/rcli-" .. self.id .. ".png"
   self:after(0, function()
     local document, problem = rex.fs.read(self.options.path)
     if not document then return fail(self, tostring(problem)) end
@@ -289,7 +314,7 @@ rex.block_type{
   name = "codes.ingram.rcli.document",
   title = "RemoteCompose",
   description = "Plays a RemoteCompose document with rcli.",
-  options = { path = "string" },
+  options = { path = "string", text = "boolean?" },
   events = { host_action = { id = "string", name = "string", value = "string" } },
 
   create = start,
@@ -297,6 +322,7 @@ rex.block_type{
   close = function(self)
     self.cache.closed = true
     if self.cache.process then self.cache.process:kill() end
+    if self.cache.picture then os.remove(self.cache.picture) end
   end,
 
   methods = {
@@ -348,7 +374,13 @@ rex.block_type{
       return
     end
     local width, height = frame.width, frame.height
-    if cache.width ~= width or cache.height ~= height then
+    local shape
+    if cache.picture then
+      kit.stream(self, frame, cache.picture, { fps = 30 })
+      shape = cache.rexkit_cell and cache.rexkit_cell.tall / cache.rexkit_cell.wide
+    end
+    if cache.width ~= width or cache.height ~= height or cache.shape ~= shape then
+      cache.shape = shape
       cache.width, cache.height, cache.screen = width, height, new_screen()
       -- Every size is sent, even one that has already changed again: rcli draws the whole document
       -- only for a size that differs from the last.

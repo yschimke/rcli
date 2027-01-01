@@ -20,10 +20,30 @@ with the server of Rex 1.1.0-preview.5 on Linux.
    `rex.plugin{ name = "rcli", module = "rcli", settings = { rcli = "/path/to/rcli" } }`.
 3. Run `rex config reload`.
 
+## Pictures
+
+The block can show the document as a picture instead of text, drawn by the Compose player. This needs
+two more things, on the computer that runs the Rex server (macOS or Linux):
+
+- `rcrender` from [rc-players](https://github.com/yschimke/rc-players/tree/main/rc-tools), with its `-i`
+  option.
+- [RexKit](https://github.com/ZBGC/rexkit)'s `rexkit.lua`, next to `rcli.lua`. `rexkit new` puts one in
+  the block it makes. It isn't part of Rex, and wraps the way Rex starts a plugin.
+
+In `init.lua`, use RexKit in place of `rex.plugin`, and say where `rcrender` is:
+
+```lua
+require("rexkit").plugin{ name = "rcli", module = "rcli", settings = { rcrender = "/path/to/rcrender" } }
+```
+
+Blocks then show pictures, except ones with the option `"text":true`. Where Rex can't show pictures,
+they show text.
+
 ## Use
 
 ```sh
 rex block new codes.ingram.rcli.document '{"path":"/absolute/path/card.rc"}'
+rex block new codes.ingram.rcli.document '{"path":"/absolute/path/card.rc","text":true}'
 rex block call -b BLOCK set '{"name":"title","value":"Hello"}'   # a named text in the document
 rex events -s SESSION --json                                     # with the document's host actions
 ```
@@ -35,8 +55,12 @@ For a document that animates, it sends `request_frame` once `nextWakeDelayMs` ha
 times a second, and only after Rex has drawn the last frame. Rex draws a block that nobody looks at
 about once a second, so a hidden one costs little.
 
+A picture works the same way: `rcrender -i` takes the same messages and replaces a PNG file, which
+RexKit's `kit.stream` watches.
+
 ## Limits
 
-- It draws with text cells only, not with Kitty images.
+- Without RexKit it draws with text cells only, not with Kitty images.
+- A picture has 10 pixels for the width of a cell, as rcli counts them, so a sharp screen enlarges it.
 - Each block is a JVM of its own.
 - Only text variables can be set, and pasted text is ignored.
